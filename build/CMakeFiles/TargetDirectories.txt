@@ -1,0 +1,7 @@
+/home/mnevekin/projects/filter-obscene/audio-censor-plugin/build/CMakeFiles/audio-censor-plugin.dir
+/home/mnevekin/projects/filter-obscene/audio-censor-plugin/build/CMakeFiles/edit_cache.dir
+/home/mnevekin/projects/filter-obscene/audio-censor-plugin/build/CMakeFiles/rebuild_cache.dir
+/home/mnevekin/projects/filter-obscene/audio-censor-plugin/build/CMakeFiles/list_install_components.dir
+/home/mnevekin/projects/filter-obscene/audio-censor-plugin/build/CMakeFiles/install.dir
+/home/mnevekin/projects/filter-obscene/audio-censor-plugin/build/CMakeFiles/install/local.dir
+/home/mnevekin/projects/filter-obscene/audio-censor-plugin/build/CMakeFiles/install/strip.dir

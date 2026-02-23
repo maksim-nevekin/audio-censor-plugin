@@ -1,0 +1,26 @@
+Audio Censor Plugin for OBS Studio - Quick Install
+==================================================
+
+Windows:
+  1. Copy audio-censor-plugin.dll to:
+     %APPDATA%\obs-studio\plugins\audio-censor\bin\64bit\
+  2. Copy folder "data" (beep_default.wav, banlist_twitch.txt) to:
+     %APPDATA%\obs-studio\plugins\audio-censor\data\
+  3. Restart OBS. Add filter: Audio Censor Filter to your audio source.
+
+macOS:
+  1. Copy libaudio-censor-plugin.dylib to:
+     ~/Library/Application Support/obs-studio/plugins/audio-censor/bin/
+  2. Copy "data" folder to:
+     ~/Library/Application Support/obs-studio/plugins/audio-censor/data/
+  3. Restart OBS.
+
+Linux:
+  1. Copy libaudio-censor-plugin.so to:
+     ~/.config/obs-studio/plugins/audio-censor/
+     or use: sudo make install (from build dir)
+  2. Copy "data" to the same plugin directory if needed.
+  3. Restart OBS.
+
+Download a Vosk model from https://alphacephei.com/vosk/models
+and set "Vosk model path" in Tools -> Audio Censor or in the filter properties.
